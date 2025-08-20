@@ -5,6 +5,9 @@ permalink: /services/
 author_profile: true
 ---
 
+### 2026
+*PC Member:* OSDI
+
 ### 2025
 *PC Member:* ICDCS, ATC, DSN (Doctoral Forum Track) 
 *Reviewer:* NSDI
