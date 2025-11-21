@@ -43,7 +43,8 @@ To build and run the site locally using Docker:
 docker build . -t homepage_local
 
 # Run the container
-docker run -p 4000:4000 homepage_local
+# docker run -p 4000:4000 homepage_local
+docker run -p 4000:4000 -v $(pwd):/usr/src/app homepage_local
 ```
 
 The site will be available at `http://localhost:4000`.

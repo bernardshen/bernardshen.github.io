@@ -2,6 +2,8 @@
 main:
   - title: "Publications"
     url: /publications/
+  - title: "Students"
+    url: /students/
   - title: "Services"
     url: /services/
   - title: "Teaching"

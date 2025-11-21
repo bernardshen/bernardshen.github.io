@@ -20,9 +20,8 @@ FROM bernardshen1230/homepage:latest
 
 WORKDIR /usr/src/app
 
-RUN rm -rf ./*
-
-COPY . .
+# Define volume mount point - this will be mounted from the host
+VOLUME ["/usr/src/app"]
 
 # Command to serve the Jekyll site
 CMD ["bundle", "exec", "jekyll", "serve", "-H", "0.0.0.0", "-w", "--config", "_config.yml"]
