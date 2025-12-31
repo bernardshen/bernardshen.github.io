@@ -27,6 +27,7 @@ Check <a href="openings">openings</a> for more details.
 
 News
 -----
+- Invited to serve as a PC member of ICDCS'26.
 - I will serve as a PC member of OSDI'26.
 - I will serve as PC members of ICDCS'25 and USENIX ATC'25.
 - Our paper *CHIME: A Cache-Efficient and High-Performance Hybrid Index on Disaggregated Memory* has been accepted by SOSP 2024!
