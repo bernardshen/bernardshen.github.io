@@ -15,7 +15,7 @@ Jiacheng Shen is an Assistant Professor of Electrical and Computer Engineering a
 <!-- *I'm actively looking for Ph.D./M.Phil studengs starting from 2026 spring/fall to work with me on machine learning systems and distributed systems. Please drop me an email (jc.shen@dukekunshan.edu.cn) with the subject "{PhD/MPhil/RA}-{Your Name}" (e.g., PhD-Jiacheng Shen) with your CV and transcript attached.* -->
 
 <div class="warning">
-<div class="warning-title"><p>Openings for 26 Spring/Fall</p></div>
+<div class="warning-title"><p>Openings for 26 Fall/27 Spring</p></div>
 <div class="warning-text">
 <p style="margin-top:0.8em">
 I'm actively looking for Ph.D./MPhil/RA students to work with me on machine learning systems and data center resource disaggregation. Feel free to drop me an email (jc.shen@dukekunshan.edu.cn) with the subject "{PhD|MPhil|RA}-{Your Name}" (e.g., PhD-Jiacheng Shen) with your CV and transcripts attached, if you are interested. 
@@ -27,12 +27,13 @@ Check <a href="openings">openings</a> for more details.
 
 News
 -----
-- Invited to serve as a PC member of ICDCS'26.
-- I will serve as a PC member of OSDI'26.
-- I will serve as PC members of ICDCS'25 and USENIX ATC'25.
+- Our new paper *Cider: Boosting Memory-Disaggregated Key-Value Stores with Pessimistic Synchronization* has been accepted by VLDB 2026! Congratulations to Yuxuan and other collaborators!
+- Invited to serve as a PC member for SOSP'26 BigMem Workshop.
+- Invited to serve as a PC member for ICDCS'26.
+- I will serve as a PC member for OSDI'26.
+- I will serve as PC members for ICDCS'25 and USENIX ATC'25.
 - Our paper *CHIME: A Cache-Efficient and High-Performance Hybrid Index on Disaggregated Memory* has been accepted by SOSP 2024!
 - We are maintaining a paper list tracking advances in resource disaggregation and memory disaggregation. Check [here](https://github.com/dmemsys/awesome-disaggregated-memory) for more information!
-- Our new paper *Ditto: An Elastic and Adaptive Memory-Disaggregated Caching System* has been accepted by SOSP 2023!
 
 
 Selected Publications
