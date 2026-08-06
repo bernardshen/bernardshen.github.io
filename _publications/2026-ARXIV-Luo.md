@@ -6,5 +6,5 @@ venue: 'arxiv'
 paperurl: 'https://arxiv.org/abs/2607.28150'
 codeurl: ''
 preprint: true
-authors: Xuchuan Luo, <u>Jiacheng Shen*</u>, Xin Wang, Yangfan Zhou. 
+authors: Xuchuan Luo, <u>Jiacheng Shen</u>, Xin Wang, Yangfan Zhou. 
 ---
