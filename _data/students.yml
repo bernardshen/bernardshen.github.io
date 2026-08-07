@@ -1,0 +1,67 @@
+# Student data for /students/ page (_pages/students.md renders this file).
+#
+# Fields per student:
+#   name          (required) student name
+#   start         enrollment year, e.g. 2024
+#   end           graduation year; omit if still active (renders "2024 –")
+#   status        free text that replaces the year range, e.g. "In-coming 2026 Fall"
+#   cosupervisor  e.g. "Prof. Yangfan Zhou @ FDU"; omit if none
+#   topic         research topic
+#   publications  list of {name, venue, url}
+#   next          post-graduation destination, e.g. "Meituan" or "M.S. @ CMU"
+
+- title: PhD Students
+  students:
+    - name: Yongsheng Yan
+      start: 2024
+      cosupervisor: Prof. Yangfan Zhou @ FDU
+      topic: Mobile LLM Inference
+      publications:
+        - name: EdgeFlow
+          venue: arXiv'26
+          url: https://arxiv.org/abs/2604.09083
+
+- title: Master Students
+  students:
+    - name: Yuxuan Du
+      start: 2023
+      end: 2026
+      cosupervisor: Prof. Xin Wang @ FDU
+      topic: Memory Disaggregation
+      publications:
+        - name: CIDER
+          venue: VLDB'26
+          url: https://arxiv.org/abs/2604.03007
+      next: Meituan
+    - name: Yifan Xiao
+      start: 2024
+      cosupervisor: Prof. Yangfan Zhou @ FDU
+      topic: GPU Virtualization
+    - name: Jianrong Qiu
+      start: 2025
+      cosupervisor: Prof. Yangfan Zhou @ FDU
+      topic: KVCache Management for LLM
+    - name: Yuhao Zhao
+      start: 2025
+      cosupervisor: Prof. Xin Wang @ FDU
+      topic: KVCache Management for LLM
+    - name: Zhengxu Jing
+      status: In-coming 2026 Fall
+      cosupervisor: Prof. Pingjia He @ CUHK-SZ
+
+- title: DKU Undergrads
+  students:
+    - name: Zhiyuan Shen
+      start: 2023
+      topic: Kernel Optimization for Mobile LLM Inference
+    - name: Ruoying Wang
+      start: 2024
+      topic: Mobile GUI Agent Acceleration
+    - name: Junpeng Wang
+      start: 2023
+      topic: Mobile GUI Agent Acceleration
+    - name: Jiahe Chen
+      start: 2022
+      end: 2026
+      topic: LLM for Software Engineering
+      next: M.S. @ CMU
