@@ -5,9 +5,13 @@ permalink: /students/
 author_profile: true
 ---
 
-## Master Students
+## PhD Students
 - **Yongsheng Yan** <span style="color: gray;">(Co-supervised with Prof. Yangfan Zhou @ FDU)</span>
   - <span style="color:rgba(0, 102, 204, 0.72);"><em>Research Topic:</em></span> Mobile LLM Inference
+
+## Master Students
+- **Yuxuan Du** <span style="color: gray;">(Co-supervised with Prof. Xin Wang @ FDU)</span>
+  - <span style="color: rgba(0, 102, 204, 0.72);"><em>Research Topic:</em></span> Memory Disaggregation
 - **Yifan Xiao** <span style="color: gray;">(Co-supervised with Prof. Yangfan Zhou @ FDU)</span>
   - <span style="color: rgba(0, 102, 204, 0.72);"><em>Research Topic:</em></span> GPU Virtualization
 - **Jianrong Qiu** <span style="color: gray;">(Co-supervised with Prof. Yangfan Zhou @ FDU)</span>
@@ -16,8 +20,10 @@ author_profile: true
 
 ## DKU Undergrads
 - **Zhiyuan Shen**
-  - <span style="color: rgba(0, 102, 204, 0.72);"><em>Research Topic:</em></span> Algorithms for Edge LLM Inference
-
-## Other Mentees
-- **Yuxuan Du** (Master @ FDU)
-  - <span style="color: rgba(0, 102, 204, 0.72);"><em>Research Topic:</em></span> Memory Disaggregation
+  - <span style="color: rgba(0, 102, 204, 0.72);"><em>Research Topic:</em></span> Kernel Optimization for Mobile LLM Inference
+- **Ruoying Wang**
+  - <span style="color: rgba(0, 102, 204, 0.72);"><em>Research Topic:</em></span> Mobile GUI Agent Acceleration
+- **Junpeng Wang**
+  - <span style="color: rgba(0, 102, 204, 0.72);"><em>Research Topic:</em></span> Mobile GUI Agent Acceleration
+- **Jiahe Chen**
+  - <span style="color: rgba(0, 102, 204, 0.72);"><em>Research Topic:</em></span> LLM for Software Engineering
