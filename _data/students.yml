@@ -8,7 +8,7 @@
 #   cosupervisor  e.g. "Prof. Yangfan Zhou @ FDU"; omit if none
 #   topic         research topic
 #   publications  list of {name, venue, url}
-#   next          post-graduation destination, e.g. "Meituan" or "M.S. @ CMU"
+#   next          post-graduation destination (rendered as "→ ..."), e.g. "Meituan" or "M.S. @ CMU"
 
 - title: PhD Students
   students:
@@ -32,7 +32,7 @@
         - name: CIDER
           venue: VLDB'26
           url: https://arxiv.org/abs/2604.03007
-      next: Meituan
+      next: SDE @ Meituan
     - name: Yifan Xiao
       start: 2024
       cosupervisor: Prof. Yangfan Zhou @ FDU
@@ -46,22 +46,22 @@
       cosupervisor: Prof. Xin Wang @ FDU
       topic: KVCache Management for LLM
     - name: Zhengxu Jing
-      status: In-coming 2026 Fall
+      start: 2026
       cosupervisor: Prof. Pingjia He @ CUHK-SZ
 
 - title: DKU Undergrads
   students:
-    - name: Zhiyuan Shen
-      start: 2023
-      topic: Kernel Optimization for Mobile LLM Inference
-    - name: Ruoying Wang
-      start: 2024
-      topic: Mobile GUI Agent Acceleration
-    - name: Junpeng Wang
-      start: 2023
-      topic: Mobile GUI Agent Acceleration
     - name: Jiahe Chen
       start: 2022
       end: 2026
       topic: LLM for Software Engineering
       next: M.S. @ CMU
+    - name: Zhiyuan Shen
+      start: 2023
+      topic: Kernel Optimization for Mobile LLM Inference
+    - name: Junpeng Wang
+      start: 2023
+      topic: GUI Agent Acceleration
+    - name: Ruoying Wang
+      start: 2024
+      topic: GUI Agent Acceleration
