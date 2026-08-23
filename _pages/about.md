@@ -27,6 +27,7 @@ Check <a href="openings">openings</a> for more details.
 
 News
 -----
+- One paper is accpeted by the AgenticDev workshop of ASE 2026! The paper is done by Jiahe, a DKU undergraduate student as his Signature Work. Congratulations to Jiahe!
 - Our new paper *Cider: Boosting Memory-Disaggregated Key-Value Stores with Pessimistic Synchronization* has been accepted by VLDB 2026! Congratulations to Yuxuan and other collaborators!
 - Invited to serve as a PC member for SOSP'26 BigMem Workshop.
 - Invited to serve as a PC member for ICDCS'26.
