@@ -49,6 +49,23 @@
       start: 2026
       cosupervisor: Prof. Pingjia He @ CUHK-SZ
 
+- title: Mentees
+  students:
+    - name: Xuchuan Luo
+      start: 2022
+      end: 2026
+      topic: Memory Disaggregation and MLSys
+      publications:
+        - name: SMART
+          venue: OSDI'23
+          url: https://www.usenix.org/conference/osdi23/presentation/luo-xuchuan
+        - name: CHIME
+          venue: SOSP'24
+          url: https://dl-acm-org.proxy.lib.duke.edu/doi/10.1145/3694715.3695959
+        - name: SmartGen
+          venue: arXiv'26
+          url: https://arxiv.org/abs/2607.28150
+
 - title: DKU Undergrads
   students:
     - name: Jiahe Chen
